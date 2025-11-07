@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Racer</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/fac54f0bd8.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body class="bg-dark text-light">
+    <div class="container py-5 text-center">
+        <h1 class="mb-4 neon-text">🏎️ Typing Speed Racer</h1>
+
+        <div id="countdown" class="display-4 fw-bold mb-4"></div>
+        <div id="typingTime" class="mb-3">
+            <img src="https://assets.ccbp.in/frontend/dynamic-webapps/clock-img.png" height="60px" width="60px">
+            <span class="timer ml-3 mr-1" id="timer">0</span><span>seconds</span>
+        </div>
+
+        <div class="card shadow-lg p-4 bg-black text-light rounded-4">
+            <p id="text" class="type-text fs-5 mb-3"></p>
+            <textarea id="input" class="form-control mb-3" rows="4" placeholder="Start typing..." disabled></textarea>
+
+            <div class="progress mb-3" style="height: 15px;">
+                <div id="progressBar" class="progress-bar bg-success" style="width: 0%"></div>
+            </div>
+
+            <button id="startBtn" class="btn btn-lg btn-primary px-4">Start Race</button>
+            <button id="resetBtn" class="btn btn-lg btn-secondary px-4 d-none">Reset</button>
+            <button id="restartBtn" class="btn btn-lg btn-danger px-4 ms-2 d-none">Restart</button>
+        </div>
+
+        <div id="Results" class="card shadow-lg mt-3 p-4 bg-black text-light rounded-4 d-none">
+            <div id="stats" class="text-dark mt-3 d-none">
+                <h4 class="mb-3 text-center">📊 Results</h4>
+                <p>⏱️ Time : <span id="time">0</span>s</p>
+                <p>⚡ Speed : <span id="wpm">0</span> WPM</p>
+                <p>🎯 Accuracy : <span id="accuracy">0</span>%</p>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
